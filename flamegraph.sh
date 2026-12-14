@@ -1,6 +1,10 @@
 #!/bin/sh
 # Copyright IBM Corporation. All Rights Reserved.
 # SPDX-License-Identifier: Apache-2.0
+# 
+# usage: ~/flamegraph.sh javacore*
+#    or: nohup sh -c "{ time ~/flamegraph.sh . ; }" &
+#    or: nohup sh -c "{ time ~/flamegraph.sh -a '-v onlyThreads=(WebContainer)' . ; }" &
 
 SCRIPTDIR=$(dirname "$0")
 
